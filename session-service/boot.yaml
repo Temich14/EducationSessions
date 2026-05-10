@@ -1,0 +1,14 @@
+---
+grpc:
+  - name: session
+    enabled: true
+    port: 8080
+    gwPort: 8080
+    enableReflection: true
+    middleware:
+      logging:
+        enabled: true
+      prom:
+        enabled: true
+      trace:
+        enabled: false
